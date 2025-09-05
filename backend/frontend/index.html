@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌤️ Weather App</h1>
+    
+    <div class="input-box">
+      <input type="text" id="city" placeholder="Şehir adı girin">
+      <button id="weeklyGetWeatherBtn">Haftalık Hava Durumu</button>
+      <button id="getWeatherBtn">Hava Durumunu Getir</button>
+    </div>
+    <div id="weekly-result"></div>
+
+
+
+    
+    <div id="result" class="weather-card">
+      <i id="weather-icon" class="fas fa-sun fa-3x" style="margin-bottom: 15px;"></i>
+      <div id="city-name" style="font-size:1.5rem; font-weight:600;">Şehir Seçin</div>
+      <div id="temperature" style="font-size:2rem; font-weight:700; margin-top:10px;">--°C</div>
+      <div id="description" style="margin-top:5px; font-style:italic;">Hava durumu burada görünecek</div>
+    </div>
+  </div>
+ 
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
